@@ -2,8 +2,6 @@
 
 AirLLM is free and open source. Official link: **https://github.com/lyogavin/airllm**
 
-📄 Prefer a PDF? [Open the steps as a PDF](AirLLM-Setup-Steps.pdf)
-
 ## Before you start
 
 - A Windows or Linux computer with an **NVIDIA graphics card**. 4 GB of graphics memory is enough for this model, by the developer's figures.

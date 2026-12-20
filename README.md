@@ -6,7 +6,7 @@ Tech, simply explained. Here you'll find the steps, code and links from the **@s
 
 | Guide | What it helps you do |
 |---|---|
-| [AirLLM Steps](AirLLM-Steps) | Run a big open-source model on a laptop with a small graphics card |
+| [AirLLM Steps](AirLLM-Steps/Steps.md) | Run a big open-source model on a laptop with a small graphics card |
 
 More guides will be added here with new videos.
 
